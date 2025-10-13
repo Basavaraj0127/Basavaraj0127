@@ -1,15 +1,22 @@
-<h1 align="center">👋 Hi, I'm <span style="color:#0ea5e9;">Basavaraj Chakalabbi</span></h1>
-<h3 align="center">🎯 Aspiring Data Scientist | Data Analyst | Business Analyst</h3>
-
+<!-- 🌟 PROFILE HEADER -->
 <p align="center">
-📚 Pursuing a Post Graduate Program in Data Science and Analytics at <b>Imarticus Learning, Bangalore</b>.<br>
-💻 Passionate about analyzing data, uncovering insights, and solving business problems with data-driven solutions.
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=00BFFF&center=true&vCenter=true&width=600&lines=👋+Hi%2C+I'm+Basavaraj+Chakalabbi;🎯+Aspiring+Data+Scientist+|+Data+Analyst+|+Business+Analyst;💻+Turning+Data+into+Insights+and+Decisions!" alt="Typing SVG" />
 </p>
+
+<h3 align="center">📊 Data Science | SQL | Python | Power BI | Analytics</h3>
 
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=basavaraj0127&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views"/>
+📚 Pursuing a Post Graduate Program in Data Science and Analytics at <b>Imarticus Learning, Bangalore</b>.<br>
+💡 Passionate about analyzing data, uncovering insights, and solving business problems with data-driven solutions.
+</p>
+
+---
+
+<!-- PROFILE BADGES -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=basavaraj0127&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
   <img src="https://img.shields.io/github/followers/basavaraj0127?label=Followers&style=social"/>
   <img src="https://img.shields.io/github/stars/basavaraj0127?label=Stars&style=social"/>
 </p>
@@ -26,7 +33,7 @@
 - 💡 Skilled in **SQL, Python, Power BI, Data Cleaning, and Business Analytics**  
 - 📊 Passionate about transforming raw data into actionable business insights  
 - 🧠 Exploring **EDA, Machine Learning, and Visualization**  
-- 📝 Writing articles on **[Medium](https://medium.com/@basavaraddi0127)**  
+- 📝 Writing on **[Medium](https://medium.com/@basavaraddi0127)**  
 - 📫 Reach me: **basavarajchakalabbi0128@gmail.com**
 
 ---
@@ -79,21 +86,6 @@
 
 ---
 
-### 🏆 Featured Projects
-
-#### 📚 [SQL Projects – 8 Week SQL Challenge](https://github.com/Basavaraj0127/SQL-PROJECTS)
-- 💾 Solved 6 real-world SQL case studies from Danny Ma’s Challenge  
-- 🧮 Advanced SQL: CTEs, window functions, joins, and data cleaning  
-- 📈 Projects: *Danny’s Diner*, *Pizza Runner*, *Foodie-Fi*, *Data Bank*, *Data Mart*, and *Clique Bait*
-
-#### 📊 Power BI Dashboards
-- Interactive dashboards with KPIs and DAX calculations  
-
-#### 🤖 Python Analytics Projects
-- Data Cleaning, EDA, and Predictive Modeling using Pandas, NumPy, and Scikit-learn  
-
----
-
 ### 🐍 GitHub Contribution Snake
 
 <p align="center">
@@ -102,18 +94,26 @@
 
 ---
 
-### ⚡ Activity & Metrics
+### ⚡ Activity Graph
 
 <p align="center">
-  <img src="https://metrics.lecoq.io/Basavaraj0127?template=classic&isocalendar=1&languages=1&achievements=1&activity=1&introduction=1&lines=1&people=1&base=header%2C%20activity%2C%20community%2C%20repositories%2C%20metadata&isocalendar.duration=full-year&languages.limit=8&languages.colors=github&languages.threshold=0%25&languages.sections=most-used&achievements.threshold=C&achievements.secrets=true&achievements.display=detailed&achievements.limit=5&config.timezone=Asia%2FKolkata" alt="GitHub Metrics"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=basavaraj0127&theme=react-dark&bg_color=1a1b27&color=70a5fd&line=38bdae&point=ffffff&hide_border=true" alt="GitHub Activity Graph"/>
 </p>
 
 ---
 
-### 🌍 Visitor Map
+### 📈 Metrics Overview
 
 <p align="center">
-  <img src="https://profile-counter.glitch.me/Basavaraj0127/count.svg" alt="Visitor Count"/>
+  <img src="https://github-readme-metrics.vercel.app/api?username=basavaraj0127&theme=tokyonight&show=activity,repositories,prs,issues,stars,commits&hide_border=true" alt="GitHub Metrics Card"/>
+</p>
+
+---
+
+### 🌍 Visitor Counter
+
+<p align="center">
+  <img src="https://profile-counter.glitch.me/basavaraj0127/count.svg" alt="Visitor Counter"/>
 </p>
 
 ---
