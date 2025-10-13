@@ -1,6 +1,8 @@
 <!-- 🌟 PROFILE HEADER -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=00BFFF&center=true&vCenter=true&width=600&lines=👋+Hi%2C+I'm+Basavaraj+Chakalabbi;🎯+Aspiring+Data+Scientist+|+Data+Analyst+|+Business+Analyst;💻+Turning+Data+into+Insights+and+Decisions!" alt="Typing SVG" />
+  <a href="https://github.com/Basavaraj0127">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=1E90FF&center=true&vCenter=true&width=650&lines=👋+Hi,+I'm+Basavaraj+Chakalabbi;🎯+Aspiring+Data+Scientist+|+Data+Analyst+|+Business+Analyst;💻+Turning+Data+into+Insights+and+Decisions!;📈+Passionate+About+Data,+Logic,+and+Visualization!" alt="Typing Animation" />
+  </a>
 </p>
 
 <h3 align="center">📊 Data Science | SQL | Python | Power BI | Analytics</h3>
@@ -16,7 +18,7 @@
 
 <!-- PROFILE BADGES -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=basavaraj0127&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
+  <img src="https://komarev.com/ghpvc/?username=basavaraj0127&label=Profile%20Views&color=1E90FF&style=flat" alt="Profile Views"/>
   <img src="https://img.shields.io/github/followers/basavaraj0127?label=Followers&style=social"/>
   <img src="https://img.shields.io/github/stars/basavaraj0127?label=Stars&style=social"/>
 </p>
