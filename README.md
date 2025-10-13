@@ -104,10 +104,12 @@
 
 ---
 
+---
+
 ### 📈 Metrics Overview
 
 <p align="center">
-  <img src="https://github-readme-metrics.vercel.app/api?username=basavaraj0127&theme=tokyonight&show=activity,repositories,prs,issues,stars,commits&hide_border=true" alt="GitHub Metrics Card"/>
+  <img src="https://metrics.lecoq.io/basavaraj0127?template=classic&base.activity=0&base.community=0&base.repositories=0&base.metadata=0&languages=1&languages.limit=8&languages.sections=most-used&languages.colors=github&languages.threshold=0%25&config.timezone=Asia%2FKolkata&config.display=large" alt="GitHub Metrics Overview"/>
 </p>
 
 ---
@@ -115,9 +117,5 @@
 ### 🌍 Visitor Counter
 
 <p align="center">
-  <img src="https://profile-counter.glitch.me/basavaraj0127/count.svg" alt="Visitor Counter"/>
+  <img src="https://visitcount.itsvg.in/api?id=basavaraj0127&icon=3&color=6" alt="Visitor Counter"/>
 </p>
-
----
-
-<h3 align="center">⚡ “Turning raw data into meaningful insights — one query at a time.” ⚡</h3>
