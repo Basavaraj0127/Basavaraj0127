@@ -1,7 +1,7 @@
 <!-- 🌟 PROFILE HEADER -->
 <p align="center">
   <a href="https://github.com/Basavaraj0127">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=1E90FF&center=true&vCenter=true&width=650&lines=👋+Hi,+I'm+Basavaraj+Chakalabbi;🎯+Aspiring+Data+Scientist+|+Data+Analyst+|+Business+Analyst;💻+Turning+Data+into+Insights+and+Decisions!;📈+Passionate+About+Data,+Logic,+and+Visualization!" alt="Typing Animation" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=1E90FF&center=true&vCenter=true&width=800&lines=👋+Hi,+I'm+Basavaraj+Chakalabbi;🎯+Aspiring+Data+Scientist+|+Data+Analyst+|+Business+Analyst;💻+Turning+Data+into+Insights+and+Decisions!;📈+Passionate+About+Data,+Logic,+and+Visualization!" alt="Typing Animation" />
   </a>
 </p>
 
@@ -104,8 +104,6 @@
 
 ---
 
----
-
 ### 📈 Metrics Overview
 
 <p align="center">
@@ -114,8 +112,8 @@
 
 ---
 
-### 🌍 Visitor Counter
-<p align="center">
-  <img src="https://img.shields.io/badge/dynamic/json?color=1E90FF&label=Visitors&query=value&url=https://api.countapi.xyz/hit/basavaraj0127.github.io/visits" alt="Visitor Counter"/>
-</p>
+<h3 align="center">⚡ “Analyzing the past, understanding the present, and predicting the future — one dataset at a time.” ⚡</h3>
 
+<p align="center">
+  <em>Thank you for visiting my profile — let's connect and create data-driven impact!</em>
+</p>
