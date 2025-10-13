@@ -115,7 +115,7 @@
 ---
 
 ### 🌍 Visitor Counter
-
 <p align="center">
-  <img src="https://visitcount.itsvg.in/api?id=basavaraj0127&icon=3&color=6" alt="Visitor Counter"/>
+  <img src="https://img.shields.io/badge/dynamic/json?color=1E90FF&label=Visitors&query=value&url=https://api.countapi.xyz/hit/basavaraj0127.github.io/visits" alt="Visitor Counter"/>
 </p>
+
